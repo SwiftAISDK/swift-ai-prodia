@@ -25,7 +25,8 @@
       "Sources/SwiftAIProdia/ProdiaMultipart.swift",
       "Sources/SwiftAIProdia/ProdiaProvider.swift",
       "Sources/SwiftAIProdia/ProdiaProviderOptions.swift",
-      "Sources/SwiftAIProdia/ProdiaShared.swift"
+      "Sources/SwiftAIProdia/ProdiaShared.swift",
+      "Sources/SwiftAIProdia/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIProdiaTests/FixtureDownloadTransport.swift",

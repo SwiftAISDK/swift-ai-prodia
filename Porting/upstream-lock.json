@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/prodia",
-      "reviewedVersion": "2.0.88",
+      "reviewedVersion": "2.0.91",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.prodia`, `ProdiaLanguageModel`, `ProdiaMediaModel`, `ProdiaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.prodia`, `ProdiaLanguageModel`, `ProdiaMediaModel`, `ProdiaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-KaU7XzDesl1C/jL87Q95BLkxgzQ5b9kxIpa/jQ3nWt8xUd3IkBZRvqXGg7up9HqVxvLNbb4XOsSvrmzTPWHAcg==",
-      "sourceRef": "npm:@ai-sdk/prodia@2.0.88",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-JdKrgtJFrAtxgRYP1wQ34TqryxQMM85LuR02/Dz4SXk2QTGF9bI74HMEqye95NEUO737SZCxwVuWe4XvJ75ztw==",
+      "sourceRef": "npm:@ai-sdk/prodia@2.0.91",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -17,7 +17,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
