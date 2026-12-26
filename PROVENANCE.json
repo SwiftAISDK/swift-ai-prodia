@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-prodia",
-  "version": "1.3.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.3.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/prodia request identity to 2.0.95.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/prodia request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-prodia",
   "upstream": [
     {
       "name": "@ai-sdk/prodia",
-      "reviewedVersion": "2.0.95",
+      "reviewedVersion": "2.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.prodia`, `ProdiaLanguageModel`, `ProdiaMediaModel`, `ProdiaProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-prodia/Porting/map.json and the package test suite. Matching-release comparison for 2.0.95 to 2.0.102.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-4e+nOEzo/lTGwsiSazbGFZgQgSvMD71nPtIh1x26vLTnoUHQ37sKNMnYY2BG9FYNz5csVoEcFlayK6w/RxNvWg==",
-      "sourceRef": "npm:@ai-sdk/prodia@2.0.95",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-dpi7p11a/2A7JcJwEgNEjGl7VhyNknjh3sRK9MORBCy0CiVjH+P3+fEc9SANdgv51SMZdp67GPNZgZ2n9qJzFA==",
+      "sourceRef": "npm:@ai-sdk/prodia@2.0.102",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
@@ -40,7 +40,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/prodia request identity to 2.0.95."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -83,7 +83,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-prodia/Sources/SwiftAIProdia/ProdiaProvider.swift",
-      "sha256": "7180bd41b65b46fed5cd20da3c130f57ab8f578fb1de73af18e36f102f8c86b5"
+      "sha256": "fe1638dd1babb9e4738636a616d3c462aef16121048741886f0f3117e3ea17e5"
     },
     {
       "canonicalPath": "Packages/swift-ai-prodia/Sources/SwiftAIProdia/ProdiaProviderOptions.swift",
@@ -111,11 +111,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-prodia/Tests/SwiftAIProdiaTests/ProdiaProviderTests.swift",
-      "sha256": "cf7ad9e08f797bb687b43d4cff7961c26f8c58dd42880037fd208e9137889250"
+      "sha256": "2f355c2ffc008074e866004dbaa9d379c72b8c5f4c57fdcd791e86cc3d244d89"
     },
     {
       "canonicalPath": "Packages/swift-ai-prodia/Tests/SwiftAIProdiaTests/ProdiaProviderUpstreamTests.swift",
-      "sha256": "7e805a541c0ad8e224ed76e25f0a79057baf2c3bfe6baef9154346f15651c69e"
+      "sha256": "fb6819a350c4de4ea47ff8accca80b790a1b60b4871566f054d461f85c0be9a1"
     },
     {
       "canonicalPath": "Packages/swift-ai-prodia/Tests/SwiftAIProdiaTests/ProdiaUpstreamFixtures.swift",
